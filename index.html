@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Policía DICRIM RP</title>
+<link rel="stylesheet" href="style.css">
+
+<script>
+function mostrar(seccion) {
+    document.getElementById("bienvenida").style.display = "none";
+    document.getElementById("normas").style.display = "none";
+    document.getElementById("recluta").style.display = "none";
+
+    document.getElementById(seccion).style.display = "block";
+}
+</script>
+</head>
+
+<body>
+
+<header>
+🚔 Policía Nacional - DICRIM RP
+</header>
+
+<section class="hero">
+<h1>Bienvenido al servidor RP</h1>
+<p>Disciplina, orden y realismo policial</p>
+</section>
+
+<div class="container">
+
+<!-- BOTONES -->
+<div class="menu">
+<button class="btn-sobre" onclick="mostrar('bienvenida')">Inicio</button>
+<button class="btn-normas" onclick="mostrar('normas')">Normas</button>
+<button class="btn-recluta" onclick="mostrar('recluta')">Reclutamiento</button>
+</div>
+
+<!-- BIENVENIDA (ANTES ERA SOBRE EL SERVIDOR) -->
+<div id="bienvenida" class="card">
+<h2>👋 Bienvenido</h2>
+<p>Bienvenido al servidor oficial de Policía Nacional - DICRIM RP.</p>
+<p>Aquí encontrarás un ambiente de semi-rol enfocado en disciplina, organización y realismo.</p>
+<p>Respeta las normas, mantén el orden y disfruta del rol.</p>
+</div>
+
+<!-- NORMAS -->
+<div id="normas" class="card" style="display:none;">
+<h2>⚠️ Normas</h2>
+<p>- Roles básicos obligatorios</p>
+<p>- No DM</p>
+<p>- No IDS</p>
+<p>- No faltar el respeto a NADIE</p>
+</div>
+
+<!-- RECLUTAMIENTO -->
+<div id="recluta" class="card" style="display:none;">
+<h2>🎖️ Reclutamiento</h2>
+<p>- Saber rol básico</p>
+<p>- Tener interés</p>
+<p>- Amor por el rol</p>
+<p>- Disciplina</p>
+</div>
+
+<!-- DISCORD -->
+<div class="card discord-box">
+<h2>💬 Discord</h2>
+<img src="logo.png" class="logo">
+<br><br>
+<a class="btn discord" href="https://discord.gg/xUZdsyRAb" target="_blank">
+Entrar al Discord
+</a>
+</div>
+
+</div>
+
+</body>
+</html>

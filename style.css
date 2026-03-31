@@ -1,0 +1,113 @@
+/* ====== GENERAL ====== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: white;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.9)),
+    url("fondo.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* ====== HEADER ====== */
+header {
+    background: rgba(2, 6, 23, 0.9);
+    padding: 20px;
+    text-align: center;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+/* ====== HERO ====== */
+.hero {
+    text-align: center;
+    padding: 50px;
+    background: linear-gradient(90deg, rgba(2,6,23,0.9), rgba(30,41,59,0.8));
+}
+
+/* ====== CONTENEDOR ====== */
+.container {
+    padding: 20px;
+}
+
+/* ====== BOTONES MENU ====== */
+.menu {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* BOTÓN BASE */
+.menu button {
+    border: none;
+    padding: 14px 20px;
+    margin: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    color: white;
+    transition: 0.3s;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+/* COLORES POR BOTÓN */
+.btn-sobre {
+    background: linear-gradient(135deg, #0ea5e9, #0369a1);
+}
+
+.btn-normas {
+    background: linear-gradient(135deg, #ef4444, #7f1d1d);
+}
+
+.btn-recluta {
+    background: linear-gradient(135deg, #22c55e, #14532d);
+}
+
+/* HOVER */
+.menu button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 15px rgba(0,0,0,0.7);
+}
+
+/* ====== TARJETAS ====== */
+.card {
+    background: rgba(30, 41, 59, 0.85);
+    backdrop-filter: blur(6px);
+    padding: 20px;
+    margin: 10px 0;
+    border-radius: 10px;
+}
+
+/* ====== BOTONES ====== */
+.btn {
+    padding: 12px 15px;
+    border-radius: 6px;
+    text-decoration: none;
+    color: white;
+}
+
+/* DISCORD */
+.discord {
+    background: #5865F2;
+    font-weight: bold;
+}
+
+.discord:hover {
+    background: #4752c4;
+    transform: scale(1.05);
+}
+
+/* ====== LOGO ====== */
+.logo {
+    width: 180px;
+    display: block;
+    margin: 0 auto;
+}
+
+/* ====== DISCORD BOX ====== */
+.discord-box {
+    text-align: center;
+}
